@@ -21,7 +21,7 @@
     .nav-cta { border:1px solid var(--ink); padding:11px 16px; border-radius:3px; color:var(--ink); }
     .hero { min-height:630px; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:30px; padding:76px 0 86px; }
     .eyebrow { margin:0 0 24px; color:#b75f41; font-size:11px; font-weight:800; letter-spacing:.17em; text-transform:uppercase; }
-    h1 { margin:0; max-width:670px; font-family:Georgia, "Times New Roman", serif; font-size:clamp(54px, 7.5vw, 98px); font-weight:500; letter-spacing:-.065em; line-height:.98; }
+    h1 { margin:0; max-width:670px; font-family:Georgia, "Times New Roman", serif; font-size:clamp(46px, 6vw, 78px); font-weight:500; letter-spacing:-.065em; line-height:.98; }
     h1 em { color:#3f7c87; font-weight:500; }
     .dek { max-width:525px; margin:28px 0 0; color:var(--muted); font-family:Georgia,serif; font-size:21px; line-height:1.5; }
     .hero-bottom { display:flex; align-items:center; gap:18px; margin-top:36px; }
@@ -45,7 +45,7 @@
     .speaker span { display:block; margin-top:6px; color:var(--muted); font-size:12px; line-height:1.5; }
     .section { padding:96px 0; border-top:1px solid var(--line); }
     .section-head { display:grid; grid-template-columns:.75fr 1.25fr; gap:60px; align-items:start; }
-    .section h2 { margin:0; font-family:Georgia,serif; font-size:clamp(38px,5vw,60px); font-weight:500; letter-spacing:-.045em; line-height:1.06; }
+    .section h2 { margin:0; font-family:Georgia,serif; font-size:clamp(30px,3.5vw,42px); font-weight:500; letter-spacing:-.045em; line-height:1.1; }
     .section-copy { max-width:650px; color:var(--muted); font-size:16px; line-height:1.75; }
     .section-copy p { margin:0 0 16px; }
     .ideas { margin-top:60px; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
@@ -66,15 +66,32 @@
       .wrap { width:min(100% - 36px, 560px); }
       header { height:70px; } nav { gap:15px; } nav a:not(.nav-cta) { display:none; }
       .hero { grid-template-columns:1fr; padding:60px 0 55px; gap:42px; }
+      h1 { font-size:clamp(40px,10vw,62px); }
+      .dek { font-size:18px; }
+      .hero-bottom { align-items:flex-start; flex-direction:column; gap:13px; margin-top:28px; }
       .art { min-height:340px; } .peak { border-left-width:185px; border-right-width:185px; }
       .peak.back { left:-80px; border-bottom-width:240px; } .peak.mid { left:30px; border-left-width:205px; border-right-width:205px; border-bottom-width:300px; }
       .peak.front { right:-190px; border-left-width:215px; border-right-width:215px; border-bottom-width:225px; }
-      .snow { top:68px; } .section { padding:68px 0; }
-      .section-head { grid-template-columns:1fr; gap:24px; } .ideas { grid-template-columns:1fr 1fr; }
-      .idea { min-height:155px; } .idea:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid var(--line); }
+      .snow { top:68px; } .section { padding:58px 0; }
+      .section-head { grid-template-columns:1fr; gap:20px; }
+      .section-copy { font-size:15px; }
+      .ideas { grid-template-columns:1fr 1fr; margin-top:38px; }
+      .idea { min-height:165px; padding-top:20px; } .idea h3 { font-size:18px; }
+      .idea:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid var(--line); }
       .idea:nth-child(4) { border-top:1px solid var(--line); }
       .invite-inner { align-items:flex-start; flex-direction:column; gap:25px; }
+      .invite h2 { font-size:clamp(34px,9vw,48px); }
       footer { gap:15px; align-items:flex-start; flex-direction:column; }
+    }
+    @media(max-width:480px) {
+      .wrap { width:calc(100% - 32px); }
+      .ideas { grid-template-columns:1fr; }
+      .idea, .idea + .idea { min-height:0; padding:18px 0 21px; border-left:0; }
+      .idea + .idea { border-top:1px solid var(--line); }
+      .idea b { margin-bottom:15px; }
+      .speaker { grid-template-columns:62px 1fr; gap:14px; }
+      .speaker img { width:62px; height:62px; }
+      .speaker strong { font-size:19px; }
     }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
   </style>
@@ -83,7 +100,7 @@
   <div class="wrap">
     <header>
       <a class="brand" href="#top" aria-label="Dong Tian, home"><span class="brand-mark">D</span><span>Dong Tian</span></a>
-      <nav aria-label="Main navigation"><a href="#about">The idea</a><a href="#themes">What we’ll explore</a><a class="nav-cta" href="#invite">Invite Dong</a></nav>
+      <nav aria-label="Main navigation"><a href="#about">The idea</a><a href="#themes">What we’ll explore</a><a href="#development">AI in development</a><a href="#students">For students</a><a class="nav-cta" href="#invite">Invite Dong</a></nav>
     </header>
     <main id="top">
       <section class="hero" aria-labelledby="title">
@@ -100,19 +117,25 @@
         <div class="speaker"><img src="./figs/dong-tian-headshot.jpg" alt="Dong Tian"><div><strong>Dong Tian</strong><span>InterDigital · IEEE Signal Processing Society Distinguished Industry Speaker</span></div></div>
       </section>
       <section class="section" id="about">
-        <div class="section-head"><div><p class="eyebrow">The central idea</p><h2>What should we keep?</h2></div><div class="section-copy"><p>Learning and compression both search for structure in data. A learning system uses patterns to recognize what is there. A codec uses patterns to represent an image or scene in fewer bits while preserving what matters.</p><p>Each field can help the other. Learning gives compression new representations. Compression offers a useful question for learning: <strong>How much information do we need for the job at hand?</strong></p></div></div>
+        <div class="section-head"><div><p class="eyebrow">The central idea</p><h2>AI and compression both dig for structure in data.</h2></div><div class="section-copy"><p>Artificial intelligence and compression both look for structure in data. A learning system uses patterns to recognize what is there. A codec uses patterns to represent an image or scene in fewer bits while preserving what matters.</p><p>Each field can help the other. Learning gives compression new representations. Compression offers a useful question for learning: <strong>How much information do we need for the job at hand?</strong></p></div></div>
       </section>
       <section class="section" id="themes">
-        <div class="section-head"><div><p class="eyebrow">Across images, video &amp; 3D</p><h2>From better bits to richer worlds.</h2></div><div class="section-copy"><p>The talk moves from established video coding to emerging AI based approaches for graphics and generative media, then considers what it takes to deploy them well.</p></div></div>
+        <div class="section-head"><div><p class="eyebrow">Across images, video &amp; 3D</p><h2>From better bits to richer worlds.</h2></div><div class="section-copy"><p>The talk explores how learning can improve video coding and how MPEG AI-PCC applies learned compression to point clouds. It then turns to emerging directions, including generative decoding and world models, before closing with challenges in coding performance, reproducibility, complexity, and conformance.</p></div></div>
         <div class="ideas">
-          <article class="idea"><b>01 / VIDEO</b><h3>Prediction &amp; coding</h3><p>Where learning can improve motion prediction, filtering, and end to end codec design.</p></article>
-          <article class="idea"><b>02 / 3D</b><h3>AI point clouds</h3><p>How MPEG AI PCC brings learned compression to 3D graphics.</p></article>
-          <article class="idea"><b>03 / GENERATION</b><h3>Compact worlds</h3><p>Generative decoding and world models for low bitrate, interactive media.</p></article>
-          <article class="idea"><b>04 / PRACTICE</b><h3>Making it work</h3><p>Performance, reproducibility, complexity, and conformance in real systems.</p></article>
+          <article class="idea"><b>PART 1</b><h3>Video coding</h3><p>Where learning can improve motion prediction, filtering, and end to end codec design.</p></article>
+          <article class="idea"><b>PART 2</b><h3>Point cloud coding</h3><p>How MPEG AI PCC brings learned compression to 3D graphics.</p></article>
+          <article class="idea"><b>PART 3</b><h3>Emerging directions</h3><p>Generative decoding and world models for low bitrate, interactive media.</p></article>
+          <article class="idea"><b>PART 4</b><h3>Challenges</h3><p>Performance, reproducibility, complexity, and conformance in real systems.</p></article>
         </div>
       </section>
+      <section class="section" id="development">
+        <div class="section-head"><div><p class="eyebrow">A further opportunity</p><h2>Use AI to develop better compression techniques.</h2></div><div class="section-copy"><p>AI can contribute to compression beyond the codec itself. It can also help researchers explore new techniques, shape them around a task, and evaluate their trade-offs.</p><p>The goal is to turn useful patterns in data into practical coding methods—with quality, complexity, reproducibility, and conformance in view.</p></div></div>
+      </section>
+      <section class="section" id="students">
+        <div class="section-head"><div><p class="eyebrow">Research passion · Industry experience</p><h2>For students and younger audiences.</h2></div><div class="section-copy"><p>For students and younger audiences, the conversation can go beyond compression to connect broader signal processing and AI research with real industry problems. We can explore how research questions become useful techniques, how standards and products bring ideas into practice, and what engineering trade-offs look like along the way.</p><p>There is room to share industry experience, talk about research and career paths, and focus on the questions that matter most to the audience.</p></div></div>
+      </section>
       <section class="invite" id="invite">
-        <div class="wrap invite-inner"><div><p class="eyebrow">Bring the conversation to your chapter</p><h2>Explore the meeting point of AI and compression.</h2><p>From research to standards and products.</p></div><a class="button" href="mailto:dong.tian@gmail.com?subject=IEEE%20SPS%20Distinguished%20Industry%20Speaker%20invitation">Invite Dong&nbsp; ↗</a></div>
+        <div class="wrap invite-inner"><div><p class="eyebrow">Bring the conversation to your chapter</p><h2>Explore the meeting point of AI and compression.</h2><p>This page is a brief overview; the talk can be tailored to your audience and chapter.</p><p>From research to standards and products.</p></div><a class="button" href="mailto:dong.tian@gmail.com?subject=IEEE%20SPS%20Distinguished%20Industry%20Speaker%20invitation">Invite Dong&nbsp; ↗</a></div>
       </section>
     </main>
     <footer><span>Dong Tian · InterDigital</span><a href="mailto:dong.tian@gmail.com">dong.tian@gmail.com</a><span>IEEE Signal Processing Society Distinguished Industry Speaker</span></footer>
