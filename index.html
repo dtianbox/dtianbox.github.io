@@ -1,20 +1,121 @@
-<html>
-    <p align=center>
-        <picture>
-            <img src="./figs/tian_200x250.jpg" style="height:50px">
-        </picture>
-    </p>
-
-    <h3 align=center>Dong Tian Personal Page</h3>
-
-    <p>
-        <b>What's going on:</b>
-        <ul>
-            <li>Call for papers for ISCAS'25, Track 12 (MSA). See the CfP <a href="./iscas25_track12.html">here</a>.</li>
-        </ul>
-    </p>
-
-    <p style="font-size:10px; " align="left">
-        Last updated on Sept 22, 2024
-    </p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Dong Tian, IEEE Signal Processing Society Distinguished Industry Speaker, explores how artificial intelligence and compression meet.">
+  <title>Artificial Intelligence &amp; Compression — Dong Tian</title>
+  <style>
+    :root { --ink:#122a3a; --muted:#536777; --paper:#f6f5f0; --blue:#c8e2e5; --orange:#ef8057; --line:#d9dfdc; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1160px, calc(100% - 56px)); margin:auto; }
+    header { height:82px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; font-size:13px; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:50%; color:white; background:var(--ink); font-family:Georgia,serif; font-size:18px; }
+    nav { display:flex; align-items:center; gap:30px; font-size:13px; color:var(--muted); }
+    nav a { text-decoration:none; } nav a:hover { color:var(--ink); }
+    .nav-cta { border:1px solid var(--ink); padding:11px 16px; border-radius:3px; color:var(--ink); }
+    .hero { min-height:630px; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:30px; padding:76px 0 86px; }
+    .eyebrow { margin:0 0 24px; color:#b75f41; font-size:11px; font-weight:800; letter-spacing:.17em; text-transform:uppercase; }
+    h1 { margin:0; max-width:670px; font-family:Georgia, "Times New Roman", serif; font-size:clamp(54px, 7.5vw, 98px); font-weight:500; letter-spacing:-.065em; line-height:.98; }
+    h1 em { color:#3f7c87; font-weight:500; }
+    .dek { max-width:525px; margin:28px 0 0; color:var(--muted); font-family:Georgia,serif; font-size:21px; line-height:1.5; }
+    .hero-bottom { display:flex; align-items:center; gap:18px; margin-top:36px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; background:var(--ink); color:white; text-decoration:none; font-size:13px; font-weight:700; border-radius:3px; transition:transform .18s, background .18s; }
+    .button:hover { transform:translateY(-2px); background:#21465e; }
+    .duration { color:var(--muted); font-size:12px; }
+    .art { position:relative; min-height:440px; overflow:hidden; background:#d9e9e7; border-radius:2px; }
+    .art::before { content:""; position:absolute; inset:0; background:linear-gradient(155deg,rgba(255,255,255,.48),transparent 46%),linear-gradient(0deg,#bed4d3 0%,transparent 54%); }
+    .sun { position:absolute; width:96px; height:96px; top:72px; right:95px; border-radius:50%; background:#f4b68c; opacity:.9; }
+    .peak { position:absolute; bottom:0; width:0;height:0; border-left:230px solid transparent; border-right:230px solid transparent; }
+    .peak.back { left:-70px; border-bottom:300px solid #8aafb4; }
+    .peak.mid { left:100px; border-left-width:250px; border-right-width:250px; border-bottom:360px solid #527f8b; }
+    .peak.front { right:-155px; border-left-width:270px; border-right-width:270px; border-bottom:275px solid #315666; }
+    .snow { position:absolute; z-index:1; top:83px; left:calc(50% + 3px); width:0;height:0; border-left:47px solid transparent; border-right:47px solid transparent; border-bottom:76px solid #f6f5f0; transform:translateX(-50%); }
+    .snow::after { content:""; position:absolute; top:43px; left:-1px; width:0;height:0; border-left:27px solid transparent; border-right:19px solid transparent; border-bottom:34px solid #d6e8e5; }
+    .art-label { position:absolute; z-index:2; left:24px; bottom:23px; color:white; font-size:10px; font-weight:750; letter-spacing:.17em; text-transform:uppercase; }
+    .art-note { position:absolute; z-index:2; right:24px; top:22px; writing-mode:vertical-rl; color:#315666; font-size:10px; letter-spacing:.12em; text-transform:uppercase; }
+    .speaker { display:grid; grid-template-columns:88px 1fr; gap:22px; align-items:center; border-top:1px solid var(--line); padding:26px 0 30px; }
+    .speaker img { width:76px; height:76px; object-fit:cover; object-position:center top; border-radius:50%; }
+    .speaker strong { display:block; font-family:Georgia,serif; font-size:21px; font-weight:500; }
+    .speaker span { display:block; margin-top:6px; color:var(--muted); font-size:12px; line-height:1.5; }
+    .section { padding:96px 0; border-top:1px solid var(--line); }
+    .section-head { display:grid; grid-template-columns:.75fr 1.25fr; gap:60px; align-items:start; }
+    .section h2 { margin:0; font-family:Georgia,serif; font-size:clamp(38px,5vw,60px); font-weight:500; letter-spacing:-.045em; line-height:1.06; }
+    .section-copy { max-width:650px; color:var(--muted); font-size:16px; line-height:1.75; }
+    .section-copy p { margin:0 0 16px; }
+    .ideas { margin-top:60px; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .idea { padding:23px 22px 25px 0; min-height:170px; }
+    .idea + .idea { border-left:1px solid var(--line); padding-left:22px; }
+    .idea b { display:block; margin-bottom:38px; color:#47808a; font-size:11px; letter-spacing:.12em; }
+    .idea h3 { margin:0 0 9px; font-family:Georgia,serif; font-size:20px; font-weight:500; }
+    .idea p { margin:0; color:var(--muted); font-size:12px; line-height:1.6; }
+    .invite { padding:70px 0 80px; background:#173548; color:#f6f5f0; }
+    .invite-inner { display:flex; align-items:center; justify-content:space-between; gap:40px; }
+    .invite .eyebrow { color:#f4a17b; margin-bottom:16px; }
+    .invite h2 { max-width:640px; margin:0; font-family:Georgia,serif; font-size:clamp(38px,5vw,62px); font-weight:500; letter-spacing:-.04em; line-height:1.05; }
+    .invite p { color:#cad7d9; font-size:13px; line-height:1.7; }
+    .invite .button { flex:none; background:#f4a17b; color:#173548; }
+    footer { padding:24px 0; display:flex; align-items:center; justify-content:space-between; color:var(--muted); font-size:11px; }
+    footer a { text-decoration:none; }
+    @media(max-width:760px) {
+      .wrap { width:min(100% - 36px, 560px); }
+      header { height:70px; } nav { gap:15px; } nav a:not(.nav-cta) { display:none; }
+      .hero { grid-template-columns:1fr; padding:60px 0 55px; gap:42px; }
+      .art { min-height:340px; } .peak { border-left-width:185px; border-right-width:185px; }
+      .peak.back { left:-80px; border-bottom-width:240px; } .peak.mid { left:30px; border-left-width:205px; border-right-width:205px; border-bottom-width:300px; }
+      .peak.front { right:-190px; border-left-width:215px; border-right-width:215px; border-bottom-width:225px; }
+      .snow { top:68px; } .section { padding:68px 0; }
+      .section-head { grid-template-columns:1fr; gap:24px; } .ideas { grid-template-columns:1fr 1fr; }
+      .idea { min-height:155px; } .idea:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid var(--line); }
+      .idea:nth-child(4) { border-top:1px solid var(--line); }
+      .invite-inner { align-items:flex-start; flex-direction:column; gap:25px; }
+      footer { gap:15px; align-items:flex-start; flex-direction:column; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" aria-label="Dong Tian, home"><span class="brand-mark">D</span><span>Dong Tian</span></a>
+      <nav aria-label="Main navigation"><a href="#about">The idea</a><a href="#themes">What we’ll explore</a><a class="nav-cta" href="#invite">Invite Dong</a></nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <p class="eyebrow">IEEE Signal Processing Society · Distinguished Industry Speaker</p>
+          <h1 id="title">Artificial intelligence <em>&amp;</em> compression</h1>
+          <p class="dek">Two sides of the same mountain. A talk about finding structure in data—and deciding what information matters.</p>
+          <div class="hero-bottom"><a class="button" href="#about">Explore the talk <span aria-hidden="true">&nbsp; ↘</span></a><span class="duration">A 3 minute speaker preview</span></div>
+        </div>
+        <div class="art" role="img" aria-label="Illustrated mountain at sunrise, symbolizing two fields sharing the same landscape">
+          <span class="sun"></span><span class="peak back"></span><span class="peak mid"></span><span class="peak front"></span><span class="snow"></span>
+          <span class="art-note">Structure in the data</span><span class="art-label">One landscape · two perspectives</span>
+        </div>
+        <div class="speaker"><img src="./figs/tian_200x250.jpg" alt="Dong Tian"><div><strong>Dong Tian</strong><span>InterDigital · IEEE Signal Processing Society Distinguished Industry Speaker</span></div></div>
+      </section>
+      <section class="section" id="about">
+        <div class="section-head"><div><p class="eyebrow">The central idea</p><h2>What should we keep?</h2></div><div class="section-copy"><p>Learning and compression both search for structure in data. A learning system uses patterns to recognize what is there. A codec uses patterns to represent an image or scene in fewer bits while preserving what matters.</p><p>Each field can help the other. Learning gives compression new representations. Compression offers a useful question for learning: <strong>How much information do we need for the job at hand?</strong></p></div></div>
+      </section>
+      <section class="section" id="themes">
+        <div class="section-head"><div><p class="eyebrow">Across images, video &amp; 3D</p><h2>From better bits to richer worlds.</h2></div><div class="section-copy"><p>The talk moves from established video coding to emerging AI based approaches for graphics and generative media, then considers what it takes to deploy them well.</p></div></div>
+        <div class="ideas">
+          <article class="idea"><b>01 / VIDEO</b><h3>Prediction &amp; coding</h3><p>Where learning can improve motion prediction, filtering, and end to end codec design.</p></article>
+          <article class="idea"><b>02 / 3D</b><h3>AI point clouds</h3><p>How MPEG AI PCC brings learned compression to 3D graphics.</p></article>
+          <article class="idea"><b>03 / GENERATION</b><h3>Compact worlds</h3><p>Generative decoding and world models for low bitrate, interactive media.</p></article>
+          <article class="idea"><b>04 / PRACTICE</b><h3>Making it work</h3><p>Performance, reproducibility, complexity, and conformance in real systems.</p></article>
+        </div>
+      </section>
+      <section class="invite" id="invite">
+        <div class="wrap invite-inner"><div><p class="eyebrow">Bring the conversation to your chapter</p><h2>Explore the meeting point of AI and compression.</h2><p>From research to standards and products.</p></div><a class="button" href="mailto:dong.tian@gmail.com?subject=IEEE%20SPS%20Distinguished%20Industry%20Speaker%20invitation">Invite Dong&nbsp; ↗</a></div>
+      </section>
+    </main>
+    <footer><span>Dong Tian · InterDigital</span><a href="mailto:dong.tian@gmail.com">dong.tian@gmail.com</a><span>IEEE Signal Processing Society Distinguished Industry Speaker</span></footer>
+  </div>
+</body>
 </html>
