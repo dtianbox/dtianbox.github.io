@@ -29,27 +29,28 @@ Research in multi-view video coding and MV-HEVC.
 **Visiting Researcher**, Tampere University of Technology — 2002–2005  
 Research in mobile video transmission and error resilience for H.264/AVC.
 
-## Standards and Professional Service
+## Standards Service
+
+- Lead Specification Text Editor, MPEG, AI-based dynamic point-cloud compression standard (ISO/IEC 23888-5) — 2025–2027
+- Co-Chair, MPEG WG02, MPEG AI AhG — 2024–present
+- Chair, MPEG WG07, AI-based Graphics Coding AhG — 2021–present
+- Reference Software Coordinator, ITU-T H.265 | ISO/IEC 23008-2 (High Efficiency Video Coding), Annex G: Multiview high efficiency video coding (MV-HEVC) — 2007–2012
+- Reference Software Coordinator, ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex J: Multiview video coding extension with depth information (3D-AVC) — 2007–2012
+- Reference Software Coordinator, ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex H: Multiview Video Coding (MVC) — 2006–2009
+
+## Academic Service
 
 - Lead Sponsorship and Industry Chair, IEEE International Conference on Image Processing (ICIP 2027) — 2027–2027 (Singapore)
 - Evaluator, IEEE Computer Society 2027 Fellow Evaluating Committee — 2027
-- Lead Specification Text Editor, MPEG, AI-based dynamic point-cloud compression standard (ISO/IEC 23888-5) — 2025–2027
-- Co-Chair, MPEG WG02, MPEG AI AhG — 2024–present
 - Advisory Member, IEEE Signal Processing Society, Multimedia Signal Processing Technical Committee (MMSP TC) — 2024–present
 - Chair, IEEE Multimedia Systems and Applications Technical Committee (MSA TC) — 2023–2025
 - Steering Committee Member, IEEE Transactions on Multimedia — 2022–2024
-- Chair, MPEG WG07, AI-based Graphics Coding AhG — 2021–present
 - General Co-Chair, IEEE International Workshop on Multimedia Signal Processing (MMSP) — 2021–2021 (Tampere, Finland)
 - Industry Chair, IEEE International Conference on Multimedia & Expo (ICME 2021) — 2021–2021
 - General Co-Chair, IEEE International Workshop on Multimedia Signal Processing (MMSP) — 2020–2020 (Tampere, Finland (virtual edition))
 - Associate Editor, IEEE Transactions on Image Processing — 2019–2024
 - Technical Program Chair, IEEE International Workshop on Multimedia Signal Processing (MMSP) — 2019–2019 (Kuala Lumpur, Malaysia)
 - Elected Member, IEEE Signal Processing Society, Multimedia Signal Processing Technical Committee (MMSP TC) — 2018–2023
-- Reference Software Coordinator, ITU-T H.265 | ISO/IEC 23008-2 (High Efficiency Video Coding), Annex G: Multiview high efficiency video coding (MV-HEVC) — 2007–2012
-- Reference Software Coordinator, ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex J: Multiview video coding extension with depth information (3D-AVC) — 2007–2012
-- Reference Software Coordinator, ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex H: Multiview Video Coding (MVC) — 2006–2009
-
-<!-- pdfbreak -->
 
 ## Publications
 
