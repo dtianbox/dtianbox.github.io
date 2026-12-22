@@ -1,0 +1,32 @@
+name: Build CV preview
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'cv-source/**'
+      - 'cv/**'
+      - 'scripts/build_cv.py'
+      - '.agents/skills/**'
+      - '.github/workflows/cv-preview.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CV render tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex fonts-liberation
+      - name: Build page and PDF preview
+        run: python3 scripts/build_cv.py --font "Liberation Sans" --output-dir "$RUNNER_TEMP/cv-preview"
+      - name: Upload preview files
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-preview
+          path: ${{ runner.temp }}/cv-preview/
+          if-no-files-found: error

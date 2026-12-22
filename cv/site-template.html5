@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional CV and profile for Dong Tian, IEEE Fellow.">
+  <title>Dong Tian | CV</title>
+  <link rel="stylesheet" href="./cv.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Dong Tian, home"><span class="brand-mark">D</span><span>Dong Tian</span></a>
+    <nav aria-label="CV navigation">
+      <a href="../">Home</a>
+      <a class="download" href="./cv.pdf" download>Download CV PDF</a>
+    </nav>
+  </header>
+  <main class="page">
+    <p class="eyebrow">Curriculum Vitae</p>
+    $body$
+  </main>
+  <footer class="site-footer"><span>Dong Tian · IEEE Fellow</span><a href="mailto:dong.tian@gmail.com">Contact</a></footer>
+</body>
+</html>

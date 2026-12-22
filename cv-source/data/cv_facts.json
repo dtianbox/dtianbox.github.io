@@ -1,0 +1,2594 @@
+{
+  "schema_version": 2,
+  "scope": "Full structured publication, delivered-talk, and U.S. granted-patent records carried over from the original CV repository, plus its curated basic career facts. The patent total is a minimum identified count, not a certified exhaustive inventory.",
+  "person": {
+    "name": "Dong Tian",
+    "credentials": [
+      "Ph.D."
+    ],
+    "online_profiles": {
+      "google_scholar": "https://scholar.google.com/citations?user=VsGLu-QAAAAJ&hl=en",
+      "linkedin": "https://www.linkedin.com/in/dong-tian"
+    }
+  },
+  "positions": [
+    {
+      "id": "position.interdigital",
+      "title": "Senior Director and Senior Principal Engineer",
+      "organization": "InterDigital, Inc.",
+      "team": "US Video Team",
+      "start_year": 2018,
+      "end_year": null,
+      "location": "Boston, MA"
+    },
+    {
+      "id": "position.merl_sprs",
+      "title": "Senior Principal Member Research Staff",
+      "organization": "Mitsubishi Electric Research Laboratories (MERL)",
+      "start_year": 2012,
+      "end_year": 2018,
+      "location": "Cambridge, MA"
+    },
+    {
+      "id": "position.merl_pmrs",
+      "title": "Principal Member Research Staff",
+      "organization": "Mitsubishi Electric Research Laboratories (MERL)",
+      "start_year": 2010,
+      "end_year": 2012,
+      "location": "Cambridge, MA"
+    },
+    {
+      "id": "position.thomson",
+      "title": "Senior Research Scientist",
+      "organization": "Thomson Corporate Research",
+      "start_year": 2006,
+      "end_year": 2010,
+      "location": "Princeton, NJ"
+    },
+    {
+      "id": "position.tampere",
+      "title": "Visiting Researcher",
+      "organization": "Tampere University of Technology",
+      "start_year": 2002,
+      "end_year": 2005,
+      "location": "Tampere, Finland"
+    }
+  ],
+  "professional_service_and_leadership": [
+    {
+      "id": "service.mpeg_wg07_ahg_chair",
+      "title": "Chair",
+      "organization": "MPEG WG07, AI-based Graphics Coding AhG",
+      "start_year": 2021,
+      "end_year": null
+    },
+    {
+      "id": "service.mpeg_wg02_ahg_cochair",
+      "title": "Co-Chair",
+      "organization": "MPEG WG02, MPEG AI AhG",
+      "start_year": 2024,
+      "end_year": null
+    },
+    {
+      "id": "service.mpeg_standard_editor",
+      "title": "Lead Specification Text Editor",
+      "organization": "MPEG, AI-based dynamic point-cloud compression standard (ISO/IEC 23888-5)",
+      "start_year": 2025,
+      "end_year": 2027,
+      "start_month": 1
+    },
+    {
+      "id": "service.ieee_msa_chair",
+      "title": "Chair",
+      "organization": "IEEE Multimedia Systems and Applications Technical Committee (MSA TC)",
+      "start_year": 2023,
+      "end_year": 2025
+    },
+    {
+      "id": "service.ieee_tmm_steering",
+      "title": "Steering Committee Member",
+      "organization": "IEEE Transactions on Multimedia",
+      "start_year": 2022,
+      "end_year": 2024,
+      "evidence": [
+        {
+          "label": "TMM Steering Committee chair welcomed Dong Tian on board (April 2022)"
+        },
+        {
+          "label": "IEEE CASS MSA TC report lists Dong Tian as TMM Steering Committee Member (2023)",
+          "url": "https://ieee-cas.org/files/ieeecass/2023-06/MSA%20TC.pdf#page=5"
+        },
+        {
+          "label": "Dong Tian stated the appointment expired in December 2024 (January 2025)"
+        }
+      ]
+    },
+    {
+      "id": "service.ieee_mmsp_advisor",
+      "title": "Advisory Member",
+      "organization": "IEEE Signal Processing Society, Multimedia Signal Processing Technical Committee (MMSP TC)",
+      "start_year": 2024,
+      "end_year": null,
+      "evidence": [
+        {
+          "label": "IEEE SPS MMSP TC members page lists Dong Tian under Advisory Members",
+          "url": "https://signalprocessingsociety.org/community-involvement/multimedia-signal-processing/members"
+        },
+        {
+          "label": "Dong Tian’s short bio email states he is a current advisor member of IEEE MMSP (June 10, 2024)"
+        },
+        {
+          "label": "User reports Giuseppe invited and appointed Dong Tian via WhatsApp; message dated February 13, 2024",
+          "medium": "WhatsApp message",
+          "reported_by": "user",
+          "message_date": "2024-02-13"
+        }
+      ]
+    },
+    {
+      "id": "service.ieee_tip_ae",
+      "title": "Associate Editor",
+      "organization": "IEEE Transactions on Image Processing",
+      "start_year": 2019,
+      "end_year": 2024
+    },
+    {
+      "id": "service.hevc_software_coordinator",
+      "title": "Reference Software Coordinator",
+      "organization": "ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex H: Multiview Video Coding (MVC)",
+      "start_year": 2006,
+      "end_year": 2009,
+      "evidence": [
+        {
+          "label": "Appointment and period confirmed by user; JMVC/JMVM project timeline provides historical context",
+          "reported_by": "user"
+        },
+        {
+          "label": "A 2020 CV says the user coordinated reference software including MVC and 3D-AVC; it does not name JMVC/JMVM or give this role’s specific years"
+        },
+        {
+          "label": "Fraunhofer HHI identifies MVC as the multiview extension of H.264/AVC and links JMVC as its reference software",
+          "url": "https://h264.hhi.fraunhofer.de/mvc"
+        },
+        {
+          "label": "ITU-T H.264.2 lists JMVC software as supporting Multiview High and Stereo High profiles",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.264.2-201602-I%21%21PDF-E&lang=e&type=items"
+        }
+      ],
+      "software": "JMVC / JMVM"
+    },
+    {
+      "id": "service.reference_software_coordinator",
+      "title": "Reference Software Coordinator",
+      "organization": "ITU-T H.264 | ISO/IEC 14496-10 (Advanced Video Coding), Annex J: Multiview video coding extension with depth information (3D-AVC)",
+      "start_year": 2007,
+      "end_year": 2012,
+      "evidence": [
+        {
+          "label": "Appointment and period confirmed by user",
+          "reported_by": "user"
+        },
+        {
+          "label": "ITU-T H.264 | ISO/IEC 14496-10 specifies 3D-AVC in Annex J",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.264-201602-S%21%21PDF-E&lang=s&type=items#page=28"
+        },
+        {
+          "label": "H.264.2 includes reference software for 3D-AVC",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.264.2-201602-I%21%21PDF-E&lang=e&type=items"
+        },
+        {
+          "label": "Public technical reference identifies the 3D-AVC reference software as 3D-ATM",
+          "url": "https://patents.justia.com/patent/20140192157"
+        },
+        {
+          "label": "MERL 2012 technical report says Dong Tian served as software coordinator for relevant AVC and 3DV AhGs; it does not specify the exact AhGs or appointment years",
+          "url": "https://www.merl.com/publications/docs/TR2012-000.pdf#page=25"
+        },
+        {
+          "label": "ITU-T overview dates the JVT multiview coding project and notes MVC was being completed in 2008",
+          "url": "https://www.itu.int/ITU-T/2005-2008/com16/jvt/"
+        },
+        {
+          "label": "JCT-3V was created in 2012 and concluded its activities in June 2016",
+          "url": "https://www.itu.int/en/ITU-T/studygroups/2013-2016/16/Pages/video/jct3v.aspx"
+        },
+        {
+          "label": "Fraunhofer HHI overview identifies HTM as MV-HEVC/3D-HEVC reference software, says MV-HEVC was finalized in October 2014, and names Gerhard Tech as software coordinator for JCT-3V",
+          "url": "https://hevc.hhi.fraunhofer.de/mvhevc"
+        },
+        {
+          "label": "MVC and 3DV historical timeline used as context for the user-confirmed coordinator periods",
+          "url": "https://www.apsipa.org/proceedings/2017/CONTENTS/Tutorials/T2%20-%203DVideo_APSIPA2017.pdf#page=39"
+        },
+        {
+          "label": "A November 2008 resume says the user was serving as software coordinator in MPEG 3DV, in a section describing MVC/3DV work since summer 2007"
+        },
+        {
+          "label": "A June 2010 resume lists software coordinator in MPEG 3DV among responsibilities"
+        },
+        {
+          "label": "A 2012 CV lists software coordinator of JCT-3V"
+        },
+        {
+          "label": "A 2020 CV says the user coordinated reference software including 3D-AVC and MVC"
+        }
+      ],
+      "context_note": "Part of the MPEG 3DV project; role and 2007–2012 period confirmed by user.",
+      "software": "3D-ATM"
+    },
+    {
+      "id": "service.mv_hevc_reference_software_coordinator",
+      "title": "Reference Software Coordinator",
+      "organization": "ITU-T H.265 | ISO/IEC 23008-2 (High Efficiency Video Coding), Annex G: Multiview high efficiency video coding (MV-HEVC)",
+      "software": "HTM (HEVC Test Model)",
+      "start_year": 2007,
+      "end_year": 2012,
+      "context_note": "Part of the MPEG 3DV project; role and 2007–2012 period confirmed by user.",
+      "evidence": [
+        {
+          "label": "Appointment and period confirmed by user",
+          "reported_by": "user"
+        },
+        {
+          "label": "ITU-T H.265 | ISO/IEC 23008-2 (2014 edition) specifies multiview coding in Annex G",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.265-201410-S%21%21PDF-E&lang=s&type=items"
+        },
+        {
+          "label": "Fraunhofer HHI identifies HTM as the MV-HEVC reference software",
+          "url": "https://h265.hhi.fraunhofer.de/mvhevc"
+        },
+        {
+          "label": "JCT-3V report documents integration of MV-HEVC into HTM software",
+          "url": "https://www.multimedia.edu.pl/publications/JTC3V-E0003-JCT-3V-AHG-Report-3D-HEVC-Software-Integration-AHG5.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "id": "service.mmsp_elected_member",
+      "title": "Elected Member",
+      "organization": "IEEE Signal Processing Society, Multimedia Signal Processing Technical Committee (MMSP TC)",
+      "start_year": 2018,
+      "end_year": 2023,
+      "reported_by": "user"
+    },
+    {
+      "id": "service.mmsp_tpc_chair_2019",
+      "title": "Technical Program Chair",
+      "organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+      "start_year": 2019,
+      "end_year": 2019,
+      "evidence": [
+        {
+          "url": "https://cmsworkshops.com/ICIP2021/Tutorials.asp"
+        }
+      ],
+      "location": "Kuala Lumpur, Malaysia"
+    },
+    {
+      "id": "service.mmsp_general_cochair_2020",
+      "title": "General Co-Chair",
+      "organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+      "start_year": 2020,
+      "end_year": 2020,
+      "evidence": [
+        {
+          "url": "https://cmsworkshops.com/ICIP2021/Tutorials.asp"
+        }
+      ],
+      "location": "Tampere, Finland (virtual edition)",
+      "format": "Virtual"
+    },
+    {
+      "id": "service.mmsp_general_cochair_2021",
+      "title": "General Co-Chair",
+      "organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+      "start_year": 2021,
+      "end_year": 2021,
+      "evidence": [
+        {
+          "url": "https://cmsworkshops.com/ICIP2021/Tutorials.asp"
+        }
+      ],
+      "location": "Tampere, Finland",
+      "format": "Hybrid"
+    },
+    {
+      "id": "service.icme2021_industry_chair",
+      "title": "Industry Chair",
+      "organization": "IEEE International Conference on Multimedia & Expo (ICME 2021)",
+      "start_year": 2021,
+      "end_year": 2021
+    },
+    {
+      "id": "service.icip2027_sponsorship_industry_chair",
+      "title": "Lead Sponsorship and Industry Chair",
+      "organization": "IEEE International Conference on Image Processing (ICIP 2027)",
+      "start_year": 2027,
+      "end_year": 2027,
+      "location": "Singapore",
+      "reported_by": "user"
+    },
+    {
+      "id": "service.ieee_cs_fellow_evaluator_2027",
+      "title": "Evaluator",
+      "organization": "IEEE Computer Society 2027 Fellow Evaluating Committee",
+      "start_year": 2027,
+      "end_year": 2027,
+      "evidence": [
+        {
+          "label": "Committee chair confirmed the Board of Governors approved the committee; email thread ‘Invitation to serve as an Evaluator of the 2027 IEEE CS Fellow Evaluating Committee’ (August–October 2026)",
+          "medium": "Gmail"
+        },
+        {
+          "label": "IEEE Computer Society Fellows page describes the Society/Council Fellow Evaluating Committee and its 2027 committee",
+          "url": "https://www.computer.org/volunteering/awards/fellows"
+        }
+      ]
+    },
+    {
+      "id": "service.ieee_sps_distinguished_industry_speaker_2027",
+      "title": "Distinguished Industry Speaker",
+      "organization": "IEEE Signal Processing Society",
+      "start_year": 2027,
+      "end_year": null,
+      "term_note": "Lifetime designation with no fixed end year. Minimum activity: two talks in each calendar year, 2027 and 2028.",
+      "evidence": [
+        {
+          "label": "IEEE SPS Senior Administrator notified Dong Tian of selection for the 2027 class and he accepted; Gmail thread ‘2027 Class IEEE SPS Distinguished Industry Speaker’ (October 2026)",
+          "medium": "Gmail"
+        },
+        {
+          "label": "IEEE SPS announced Dong Tian among its 2027 Distinguished Industry Speakers; the announcement listed the 2027–2028 class",
+          "url": "https://signalprocessingsociety.org/our-story/news-updates/2026/12/sps-announces-2027-class-distinguished-lecturers-and-distinguished-industry-speakers"
+        },
+        {
+          "label": "SPS orientation recap states the DL/DIS title remains a lifetime designation after the active two-year term; orientation held 7 December 2026",
+          "medium": "Gmail attachment: Recording - SPS Orientation for 2026 and 2027 Classes of SPS DLs/DISs.pdf"
+        }
+      ]
+    }
+  ],
+  "awards_and_recognition": [
+    {
+      "id": "award.ieee_fellow",
+      "name": "IEEE Fellow",
+      "year": 2025,
+      "citation": "For contributions to 3D video compression, processing, and analysis."
+    },
+    {
+      "id": "award.icme_2025_certificate_of_merit",
+      "name": "Certificate of Merit, ICME 2025",
+      "year": 2025,
+      "citation": "For dedication and leadership in organizing the 2025 IEEE International Conference on Multimedia and Expo (ICME). The certificate identifies the role as Innovation Program (Industry) Chair.",
+      "evidence": [
+        {
+          "label": "Google Photos image of the ICME 2025 Certificate of Merit, photographed December 18, 2026"
+        }
+      ]
+    },
+    {
+      "id": "award.icip2024_best_student_paper_runner_up",
+      "name": "Best Student Paper Award (1st Runner-Up), IEEE ICIP",
+      "year": 2024,
+      "paper_title": "WrappingNet: Mesh Autoencoder via Deep Sphere Deformation",
+      "publication_record_id": "publication-0007",
+      "evidence": [
+        {
+          "label": "Dong Tian’s post states that WrappingNet received the ICIP 2024 Best Student Paper Award (1st Runner-Up)",
+          "url": "https://www.linkedin.com/posts/dong-tian-1a2b757_icip24-best-student-paper-award-1st-runner-up-activity-7257433265228148736-8PU4"
+        },
+        {
+          "label": "ICIP 2024 conference session lists WrappingNet as a Best Paper Candidate",
+          "url": "https://cmsworkshops.com/ICIP2024/view_paper.php?PaperNum=2093&bare=1"
+        }
+      ]
+    },
+    {
+      "id": "award.merl_directors_2013",
+      "name": "MERL Directors’ Award",
+      "year": 2013,
+      "month": 9,
+      "citation": "For contributions to depth-based 3D video coding standardization.",
+      "evidence": [
+        {
+          "label": "2024 IEEE Fellow nomination lists the 2013 MERL Directors Award, September 2013, for contributions to depth-based 3D video coding standardization"
+        }
+      ]
+    },
+    {
+      "id": "award.iscas_vspc_best_paper_2023",
+      "name": "Best Paper Award, IEEE ISCAS VSPC Track",
+      "year": 2023,
+      "evidence": [
+        {
+          "label": "2024 IEEE Fellow nomination lists Best Paper Award, IEEE ISCAS, VSPC Track, 2023"
+        }
+      ]
+    },
+    {
+      "id": "award.icme_outstanding_service_2021",
+      "name": "Outstanding Service Award, IEEE International Conference on Multimedia & Expo (ICME)",
+      "year": 2021,
+      "evidence": [
+        {
+          "label": "2024 IEEE Fellow nomination lists Outstanding Service Award, IEEE International Conference on Multimedia & Expo (ICME), 2021"
+        }
+      ]
+    },
+    {
+      "id": "recognition.cvpr_outstanding_reviewer_2021",
+      "name": "Outstanding Reviewer, IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "year": 2021,
+      "evidence": [
+        {
+          "label": "2024 IEEE Fellow nomination lists Outstanding Reviewer, IEEE Computer Vision and Pattern Recognition (CVPR), 2021"
+        }
+      ]
+    },
+    {
+      "id": "award.mpeg_ai_pcc_cfp",
+      "name": "1st Place, MPEG AI-PCC Call for Proposals",
+      "year": 2024,
+      "citation": "CV states first-place result for an AI-based point-cloud codec proposal.",
+      "review_status": "Achievement is source-stated; verify result wording and attribution before reuse."
+    }
+  ],
+  "education": [
+    {
+      "id": "education.phd",
+      "degree": "Ph.D.",
+      "field": "Electrical Engineering",
+      "institution": "Beijing University of Technology",
+      "start_year": 1998,
+      "end_year": 2001,
+      "location": "Beijing, China",
+      "thesis": "Key Technologies in Very Low Bitrate Video Transmission",
+      "focus": "Signal Processing"
+    },
+    {
+      "id": "education.meng",
+      "degree": "M.Eng.",
+      "field": "Automation",
+      "institution": "University of Science and Technology of China",
+      "start_year": 1995,
+      "end_year": 1998,
+      "location": "Hefei, China",
+      "focus": "Automation Control",
+      "degree_style": "Use M.Eng. in CV materials."
+    },
+    {
+      "id": "education.beng",
+      "degree": "B.Eng.",
+      "field": "Automation",
+      "institution": "University of Science and Technology of China",
+      "start_year": 1990,
+      "end_year": 1995,
+      "location": "Hefei, China",
+      "focus": "Control Systems",
+      "degree_style": "Use B.Eng. in CV materials."
+    }
+  ],
+  "skills": {
+    "core_ai_and_codecs": [
+      "Neural Media Compression",
+      "3D Gaussian Splatting (3DGS)",
+      "Point Clouds",
+      "Video Coding",
+      "Rate-distortion (RD) Optimization"
+    ],
+    "frameworks_and_libraries": [
+      "PyTorch",
+      "OpenCV",
+      "Point Cloud Library (PCL)"
+    ],
+    "compute_and_systems": [
+      "GPU Compute",
+      "CUDA",
+      "PBS/Slurm Clusters",
+      "C/C++",
+      "Python",
+      "TPU"
+    ],
+    "standards_and_infrastructure": [
+      "MPEG AI",
+      "ISO/IEC 23888-5",
+      "HEVC",
+      "AVC",
+      "MV-HEVC"
+    ]
+  },
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Fluent",
+      "context": "Professional / Work Language"
+    },
+    {
+      "language": "Mandarin",
+      "proficiency": "Native",
+      "context": "Mother Tongue"
+    }
+  ],
+  "bibliography": {
+    "records": [
+      {
+        "title": "Suppressing texture-depth misalignment for boundary noise removal in view synthesis",
+        "authors": [
+          "Zhao, Yin",
+          "Chen, Zhenzhong",
+          "Tian, Dong",
+          "Zhu, Ce",
+          "Yu, Lu"
+        ],
+        "year": 2010,
+        "venue_or_organization": "Picture Coding Symposium (PCS)",
+        "pages": "30--33",
+        "record_id": "publication-0041",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "New depth coding techniques with utilization of corresponding video",
+        "authors": [
+          "Liu, Shujie",
+          "Lai, PoLin",
+          "Tian, Dong",
+          "Chen, Chang Wen"
+        ],
+        "year": 2011,
+        "venue_or_organization": "Broadcasting, IEEE Transactions on",
+        "pages": "551--561",
+        "publisher": "IEEE",
+        "volume": "57",
+        "number": "2",
+        "record_id": "publication-0043",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Boundary artifact reduction in view synthesis of 3D video: from perspective of texture-depth alignment",
+        "authors": [
+          "Zhao, Yin",
+          "Zhu, Ce",
+          "Chen, Zhenzhong",
+          "Tian, Dong",
+          "Yu, Lu"
+        ],
+        "year": 2011,
+        "venue_or_organization": "Broadcasting, IEEE Transactions on",
+        "pages": "510--522",
+        "publisher": "IEEE",
+        "volume": "57",
+        "number": "2",
+        "record_id": "publication-0046",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "A trellis-based approach for robust view synthesis",
+        "authors": [
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Brand, Matthew"
+        ],
+        "year": 2011,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "605--608",
+        "record_id": "publication-0062",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Depth map up-sampling based on edge layers",
+        "authors": [
+          "Graziosi, Danillo B",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2012,
+        "venue_or_organization": "Asia-Pacific Signal & Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+        "pages": "1--4",
+        "record_id": "publication-0044",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "On modeling the rendering error in 3D video",
+        "authors": [
+          "Cheung, Ngai-Man",
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Sun, Huifang"
+        ],
+        "year": 2012,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "3021--3024",
+        "record_id": "publication-0059",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Local depth image enhancement scheme for view synthesis",
+        "authors": [
+          "Wang, Yongzhe",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2012,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "2725--2728",
+        "record_id": "publication-0060",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Analysis of 3D and multiview extensions of the emerging HEVC standard",
+        "authors": [
+          "Vetro, Anthony",
+          "Tian, Dong"
+        ],
+        "year": 2012,
+        "venue_or_organization": "SPIE Optical Engineering+ Applications",
+        "pages": "84990Y--84990Y",
+        "record_id": "publication-0061",
+        "organization": "International Society for Optics and Photonics",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Backward view synthesis prediction for 3D-HEVC",
+        "authors": [
+          "Tian, Dong",
+          "Zou, Feng",
+          "Vetro, Anthony"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "1729--1733",
+        "record_id": "publication-0040",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "View synthesis prediction using skip and merge candidates for HEVC-based 3D video coding",
+        "authors": [
+          "Zou, Feng",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "pages": "57--60",
+        "record_id": "publication-0042",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Disparity estimation of misaligned images in a scanline optimization framework",
+        "authors": [
+          "Rzeszutek, Richard",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "pages": "1523--1527",
+        "record_id": "publication-0049",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Analysis of depth map resampling filters for depth-based 3d video coding",
+        "authors": [
+          "Graziosi, DB",
+          "Rodrigues, NMM",
+          "de Faria, SMM",
+          "Tian, D",
+          "Vetro, A"
+        ],
+        "year": 2013,
+        "venue_or_organization": "International Conference on Telecommunications, Casablanca",
+        "record_id": "publication-0050",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Analysis of view synthesis prediction architectures in modern coding standards",
+        "authors": [
+          "Tian, Dong",
+          "Zou, Feng",
+          "Lee, Chris",
+          "Vetro, Anthony",
+          "Sun, Huifang"
+        ],
+        "year": 2013,
+        "venue_or_organization": "SPIE Optical Engineering+ Applications",
+        "pages": "88560V--88560V",
+        "record_id": "publication-0055",
+        "organization": "International Society for Optics and Photonics",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Synthesis distortion estimation in 3D video using frequency and spatial analysis",
+        "authors": [
+          "Fang, Lu",
+          "Cheung, Ngai-Man",
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Sun, Huifang",
+          "Yu, Lu"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "3176--3180",
+        "record_id": "publication-0056",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Novel distortion metric for depth coding of 3D video",
+        "authors": [
+          "Ma, Rui",
+          "Cheung, Ngai-Man",
+          "Au, Oscar C",
+          "Tian, Dong"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "1714--1718",
+        "record_id": "publication-0057",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "View synthesis prediction using adaptive depth quantization for 3D video coding",
+        "authors": [
+          "Zou, Feng",
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Ortega, Antonio"
+        ],
+        "year": 2013,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "1694--1698",
+        "record_id": "publication-0058",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Chebyshev and conjugate gradient filters for graph image denoising",
+        "authors": [
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Knyazev, Andrew",
+          "Vetro, Anthony"
+        ],
+        "year": 2014,
+        "venue_or_organization": "IEEE International Conference on Multimedia and Expo (ICME)",
+        "pages": "1--6",
+        "record_id": "publication-0045",
+        "organization": "IEEE",
+        "venue_qualifier": "Workshops",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "A graph-based joint bilateral approach for depth enhancement",
+        "authors": [
+          "Wang, Yongzhe",
+          "Ortega, Antonio",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2014,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "pages": "885--889",
+        "record_id": "publication-0047",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "An analytical model for synthesis distortion estimation in 3D video",
+        "authors": [
+          "Fang, Lu",
+          "Cheung, Ngai-Man",
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Sun, Huifang",
+          "Au, Oscar C"
+        ],
+        "year": 2014,
+        "venue_or_organization": "Image Processing, IEEE Transactions on",
+        "pages": "185--199",
+        "publisher": "IEEE",
+        "volume": "23",
+        "number": "1",
+        "record_id": "publication-0048",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "View synthesis prediction in the 3-D video coding extensions of AVC and HEVC",
+        "authors": [
+          "Zou, Feng",
+          "Tian, Dong",
+          "Vetro, Anthony",
+          "Sun, Huifang",
+          "Au, Oscar C",
+          "Shimizu, Shogo"
+        ],
+        "year": 2014,
+        "venue_or_organization": "Circuits and Systems for Video Technology, IEEE Transactions on",
+        "pages": "1696--1708",
+        "publisher": "IEEE",
+        "volume": "24",
+        "number": "10",
+        "record_id": "publication-0051",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Depth-assisted stereo video enhancement using graph-based approaches",
+        "authors": [
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Vetro, Anthony",
+          "Wang, Yongzhe",
+          "Ortega, Antonio"
+        ],
+        "year": 2014,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "71--75",
+        "record_id": "publication-0053",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Graph spectral motion segmentation based on motion vanishing point analysis",
+        "authors": [
+          "Tian, Dong",
+          "Kao, Jiun-Yu",
+          "Mansour, Hassan",
+          "Vetro, Anthony"
+        ],
+        "year": 2015,
+        "venue_or_organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+        "pages": "1--6",
+        "record_id": "publication-0038",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Guided signal reconstruction with application to image magnification",
+        "authors": [
+          "Gadde, Akshay",
+          "Knyazev, Andrew",
+          "Tian, Dong",
+          "Mansour, Hassan"
+        ],
+        "year": 2015,
+        "venue_or_organization": "IEEE Global Conference on Signal and Information Processing (GlobalSIP)",
+        "record_id": "publication-0039",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Depth-weighted group-wise principal component analysis for video foreground/background separation",
+        "authors": [
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Vetro, Anthony"
+        ],
+        "year": 2015,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "3230--3234",
+        "record_id": "publication-0052",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Depth map coding optimization using rendered view distortion for 3D video coding",
+        "authors": [
+          "Kim, Woo-Shik",
+          "Ortega, Antonio",
+          "Lai, PoLin",
+          "Tian, Dong"
+        ],
+        "year": 2015,
+        "venue_or_organization": "Image Processing, IEEE Transactions on",
+        "pages": "3534--3545",
+        "publisher": "IEEE",
+        "volume": "24",
+        "number": "11",
+        "record_id": "publication-0054",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Keypoint trajectory coding on compact descriptor for video analysis",
+        "authors": [
+          "Tian, Dong",
+          "Sun, Huifang",
+          "Vetro, Anthony"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "doi": "10.1109/ICIP.2016.7532341",
+        "pages": "171-175",
+        "month": "9",
+        "record_id": "publication-0032",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Graph transformation for keypoint trajectory coding",
+        "authors": [
+          "Gadde, Akshay",
+          "Knyazev, Andrew",
+          "Tian, Dong",
+          "Mansour, Hassan"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE Global Conference on Signal and Information Processing (GlobalSIP)",
+        "record_id": "publication-0033",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Attribute compression for sparse point clouds using graph transforms",
+        "authors": [
+          "Cohen, Robert A",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "1374--1378",
+        "record_id": "publication-0034",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Geometric-guided label propagation for moving object detection",
+        "authors": [
+          "Kao, Jiun-Yu",
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Ortega, Antonio",
+          "Vetro, Anthony"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "record_id": "publication-0035",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Moving object segmentation using depth and optical flow in car driving sequences",
+        "authors": [
+          "Kao, Jiun-Yu",
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Vetro, Anthony",
+          "Ortega, Antonio"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "11--15",
+        "record_id": "publication-0036",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Robust low rank dynamic mode decomposition for compressed domain crowd and traffic flow analysis",
+        "authors": [
+          "Dicle, Caglayan",
+          "Mansour, Hassan",
+          "Tian, Dong",
+          "Benosman, Mouhacine",
+          "Vetro, Anthony"
+        ],
+        "year": 2016,
+        "venue_or_organization": "IEEE International Conference on Multimedia and Expo (ICME)",
+        "pages": "1--6",
+        "record_id": "publication-0037",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Trends in efficient representation of 3D point clouds",
+        "authors": [
+          "Sugimoto, Kazuo",
+          "Cohen, Robert",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2017,
+        "venue_or_organization": "Asia-Pacific Signal & Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+        "record_id": "publication-0025",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Geometric distortion metrics for point cloud compression",
+        "authors": [
+          "Tian, Dong",
+          "Ochimizu, Hideaki",
+          "Feng, Chen",
+          "Cohen, Robert",
+          "Vetro, Anthony"
+        ],
+        "year": 2017,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "month": "9",
+        "record_id": "publication-0026",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Compression of 3-D point clouds using hierarchical patch fitting",
+        "authors": [
+          "Cohen, Robert",
+          "Krivokuca, Maja",
+          "Feng, Chen",
+          "Taguchi, Yuichi",
+          "Ochimizu, Hideaki",
+          "Tian, Dong",
+          "Vetro, Anthony"
+        ],
+        "year": 2017,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "month": "9",
+        "record_id": "publication-0027",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Contour-enhanced resampling of 3D point clouds via graphs",
+        "authors": [
+          "Chen, Siheng",
+          "Tian, Dong",
+          "Feng, Chen",
+          "Vetro, Anthony",
+          "Kovačević, Jelena"
+        ],
+        "year": 2017,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "record_id": "publication-0029",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Disc-GLasso: Discriminative graph learning with sparsity regularization",
+        "authors": [
+          "Kao, Jiun-Yu",
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Ortega, Antonio",
+          "Vetro, Anthony"
+        ],
+        "year": 2017,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "record_id": "publication-0030",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "A brief theory of guided signal reconstruction",
+        "authors": [
+          "Knyazev, Andrew",
+          "Gadde, Akshay",
+          "Mansour, Hassan",
+          "Tian, Dong"
+        ],
+        "year": 2017,
+        "venue_or_organization": "International Conference on Sampling Theory and Applications (SampTA)",
+        "month": "7",
+        "record_id": "publication-0031",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "FoldingNet: Point cloud auto-encoder via deep grid deformation",
+        "authors": [
+          "Yang, Yaoqing",
+          "Feng, Chen",
+          "Shen, Yiru",
+          "Tian, Dong"
+        ],
+        "year": 2018,
+        "venue_or_organization": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "record_id": "publication-0023",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Mining point cloud local structures by kernel correlation and graph pooling",
+        "authors": [
+          "Shen, Yiru",
+          "Feng, Chen",
+          "Yang, Yaoqing",
+          "Tian, Dong"
+        ],
+        "year": 2018,
+        "venue_or_organization": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "record_id": "publication-0024",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Fast resampling of three-dimensional point clouds via graphs",
+        "authors": [
+          "Chen, Siheng",
+          "Tian, Dong",
+          "Feng, Chen",
+          "Vetro, Anthony",
+          "Kovačević, Jelena"
+        ],
+        "year": 2018,
+        "venue_or_organization": "IEEE Transactions on Signal Processing",
+        "pages": "666-681",
+        "volume": "66",
+        "number": "3",
+        "record_id": "publication-0028",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Deep unsupervised learning of 3D point clouds via graph topology inference and filtering",
+        "authors": [
+          "Chen, Siheng",
+          "Duan, Chaojing",
+          "Yang, Yaoqing",
+          "Li, Duanshun",
+          "Feng, Chen",
+          "Tian, Dong"
+        ],
+        "year": 2019,
+        "venue_or_organization": "IEEE Transactions on Image Processing",
+        "publisher": "IEEE",
+        "month": "12",
+        "record_id": "publication-0020",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Graph based skeleton modeling for human activity analysis",
+        "authors": [
+          "Kao, Jiun-Yu",
+          "Ortega, Antonio",
+          "Tian, Dong",
+          "Mansour, Hassan",
+          "Vetro, Anthony"
+        ],
+        "year": 2019,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "record_id": "publication-0021",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Learning heuristic functions for mobile robot path planning using deep neural networks",
+        "authors": [
+          "Takahashi, Takeshi",
+          "Sun, He",
+          "Tian, Dong",
+          "Wang, Yebin"
+        ],
+        "year": 2019,
+        "venue_or_organization": "International Conference on Automated Planning and Scheduling (ICAPS)",
+        "record_id": "publication-0022",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "3D point cloud enhancement using graph-modelled multiview depth measurements",
+        "authors": [
+          "Xue Zhang",
+          "Gene Cheung",
+          "Jiahao Pang",
+          "Dong Tian"
+        ],
+        "year": 2020,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "doi": "10.1109/ICIP40778.2020.9191347",
+        "pages": "3314-3318",
+        "record_id": "publication-0019",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Graph Spectral Point Cloud Processing",
+        "authors": [
+          "Hu, Wei",
+          "Chen, Siheng",
+          "Tian, Dong"
+        ],
+        "year": 2021,
+        "publisher": "Wiley",
+        "additional_fields": {
+          "editor": "Cheung, Gene and Magli, Enrico",
+          "isbn": "9781789450286",
+          "chapter": "8"
+        },
+        "record_id": "publication-0016",
+        "publication_type": "book_chapter",
+        "book_title": "Graph Spectral Image Processing"
+      },
+      {
+        "title": "TearingNet: Point cloud autoencoder to learn topology-friendly representations",
+        "authors": [
+          "Pang, Jiahao",
+          "Li, Duanshun",
+          "Tian, Dong"
+        ],
+        "year": 2021,
+        "venue_or_organization": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "pages": "7453--7462",
+        "record_id": "publication-0017",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "FESTA: Flow estimation via spatial-temporal attention for scene point clouds",
+        "authors": [
+          "Wang, Haiyan",
+          "Pang, Jiahao",
+          "Lodhi, Muhammad A",
+          "Tian, Yingli",
+          "Tian, Dong"
+        ],
+        "year": 2021,
+        "venue_or_organization": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "pages": "14173--14182",
+        "record_id": "publication-0018",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "GRASP-Net: Geometric residual analysis and synthesis for point cloud compression",
+        "authors": [
+          "Pang, Jiahao",
+          "Lodhi, Muhammad Asad",
+          "Tian, Dong"
+        ],
+        "year": 2022,
+        "venue_or_organization": "Proceedings of the 1st International Workshop on Advances in Point Cloud Compression, Processing and Analysis",
+        "pages": "11--19",
+        "month": "10",
+        "record_id": "publication-0012",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Survey on deep learning-based point cloud compression",
+        "authors": [
+          "Quach, Maurice",
+          "Pang, Jiahao",
+          "Tian, Dong",
+          "Valenzise, Giuseppe",
+          "Dufaux, Frédéric"
+        ],
+        "year": 2022,
+        "venue_or_organization": "Frontiers in Signal Processing",
+        "record_id": "publication-0014",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Graph signal processing for geometric data and beyond: Theory and applications",
+        "authors": [
+          "Hu, Wei",
+          "Pang, Jiahao",
+          "Liu, Xianming",
+          "Tian, Dong",
+          "Lin, Chia-Wen",
+          "Vetro, Anthony"
+        ],
+        "year": 2022,
+        "venue_or_organization": "IEEE Transactions on Multimedia",
+        "record_id": "publication-0015",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "Concavity-Induced Distance for Unoriented Point Cloud Decomposition",
+        "authors": [
+          "Wang, Ruoyu",
+          "Xue, Yanfei",
+          "Surianarayanan, Bharath",
+          "Tian, Dong",
+          "Feng, Chen"
+        ],
+        "year": 2023,
+        "venue_or_organization": "IEEE Robotics and Automation Letters",
+        "doi": "10.1109/LRA.2023.3288375",
+        "pages": "4807-4814",
+        "volume": "8",
+        "number": "8",
+        "record_id": "publication-0009",
+        "publication_type": "journal_article"
+      },
+      {
+        "title": "DDA-Net: Deep distribution-aware network for point cloud compression",
+        "authors": [
+          "Ahn, Junghyun",
+          "Pang, Jiahao",
+          "Lodhi, Muhammad Asad",
+          "Tian, Dong"
+        ],
+        "year": 2023,
+        "venue_or_organization": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "record_id": "publication-0010",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Sparse convolution based octree feature propagation for lidar point cloud compression",
+        "authors": [
+          "Lodhi, Muhammad Asad",
+          "Pang, Jiahao",
+          "Tian, Dong"
+        ],
+        "year": 2023,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "record_id": "publication-0011",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Point cloud compression",
+        "authors": [
+          "Valenzise, Giuseppe",
+          "Quach, Maurice",
+          "Tian, Dong",
+          "Pang, Jiahao",
+          "Dufaux, Frédéric"
+        ],
+        "year": 2023,
+        "publisher": "Academic Press",
+        "additional_fields": {
+          "editor": "Valenzise, Giuseppe and Alain, Martin and Zerman, Emin and Ozcinar, Cagri",
+          "isbn": ""
+        },
+        "record_id": "publication-0013",
+        "publication_type": "book_chapter",
+        "book_title": "Immersive Video Technologies"
+      },
+      {
+        "title": "Towards reproducible learning-based compression",
+        "authors": [
+          "Pang, Jiahao",
+          "Lodhi, Muhammad Asad",
+          "Ahn, Junghyun",
+          "Huang, Yuning",
+          "Tian, Dong"
+        ],
+        "year": 2024,
+        "venue_or_organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+        "pages": "1--6",
+        "record_id": "publication-0006",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Wrappingnet: Mesh autoencoder via deep sphere deformation",
+        "authors": [
+          "Lei, Eric",
+          "Lodhi, Muhammad Asad",
+          "Pang, Jiahao",
+          "Ahn, Junghyun",
+          "Tian, Dong"
+        ],
+        "year": 2024,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "pages": "3320--3326",
+        "record_id": "publication-0007",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "PIVOT-Net: Heterogeneous point-voxel-tree-based framework for point cloud compression",
+        "authors": [
+          "Pang, Jiahao",
+          "Bui, Kevin",
+          "Tian, Dong"
+        ],
+        "year": 2024,
+        "venue_or_organization": "International Conference on 3D Vision (3DV)",
+        "record_id": "publication-0008",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "UH-PCC: Unified Octree and Feature Coding for Hierarchical Point Cloud Geometry Compression",
+        "authors": [
+          "Lodi, Muhammad",
+          "Pang, Jiahao",
+          "Ahn, Junghyun",
+          "Huang, Yuning",
+          "Tian, Dong"
+        ],
+        "year": 2025,
+        "venue_or_organization": "Picture Coding Symposium (PCS)",
+        "record_id": "publication-0004",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Geometry Regularized Point Cloud Autoencoder",
+        "authors": [
+          "Sadhu, Ritwik",
+          "Pang, Jiahao",
+          "Tian, Dong"
+        ],
+        "year": 2025,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "doi": "10.1109/ICIP55913.2025.11084492",
+        "pages": "623-628",
+        "record_id": "publication-0005",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "Hierarchical Motion Estimation and Compensation for Learning-Based Dynamic Point Cloud Compression",
+        "authors": [
+          "Ahn, Junghyun",
+          "Guarda, André FR",
+          "Tian, Dong"
+        ],
+        "year": 2026,
+        "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+        "record_id": "publication-0001",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "A Study of Cross-Device Reproducibility for the MPEG AI-based Point Cloud Coding Standard",
+        "authors": [
+          "Guarda, André FR",
+          "Ahn, Junghyun",
+          "Pang, Jiahao",
+          "Lodi, Muhammad",
+          "Tian, Dong"
+        ],
+        "year": 2026,
+        "venue_or_organization": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+        "record_id": "publication-0002",
+        "organization": "IEEE",
+        "publication_type": "conference_paper"
+      },
+      {
+        "title": "EntropyGS: an efficient entropy coding on 3D Gaussian splatting",
+        "authors": [
+          "Huang, Yuning",
+          "Pang, Jiahao",
+          "Zhu, Fengqing",
+          "Tian, Dong"
+        ],
+        "year": 2026,
+        "venue_or_organization": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+        "record_id": "publication-0003",
+        "publication_type": "journal_article"
+      }
+    ]
+  },
+  "talks_delivered": [
+    {
+      "title": "Learning-based Point Cloud Processing (Part I)",
+      "year": 2021,
+      "venue_or_organization": "IEEE International Conference on Image Processing (ICIP)",
+      "month": 9,
+      "record_id": "talk-0005",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Tutorial"
+    },
+    {
+      "title": "Learning-based Point Cloud Processing and Coding",
+      "year": 2021,
+      "venue_or_organization": "IEEE Visual Communication and Image Processing (VCIP)",
+      "month": 12,
+      "record_id": "talk-0006",
+      "speakers": [
+        "Tian, Dong",
+        "Valenzise, Giuseppe"
+      ],
+      "talk_type": "Tutorial"
+    },
+    {
+      "title": "Point Cloud Processing Technologies and Standards",
+      "year": 2022,
+      "venue_or_organization": "Electric Imaging (EI), Autonomous Vehicles and Machines",
+      "month": 1,
+      "record_id": "talk-0007",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Invited Talk"
+    },
+    {
+      "title": "Graph -- Its Concept and Applications in Point Cloud Processing",
+      "year": 2022,
+      "venue_or_organization": "CAAI International Conference on Artificial Intelligence (CICAI)",
+      "month": 8,
+      "record_id": "talk-0008",
+      "organization": "Chinese Association for Artificial Intelligence (CAAI)",
+      "location": "Beijing",
+      "url": "https://cicai2022.caai.cn/",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Invited Talk"
+    },
+    {
+      "title": "Learning Technologies for Immersive Media: An Introduction on Point Cloud Learning and Compression",
+      "year": 2023,
+      "venue_or_organization": "Immersive Media Compression Workshop at ICME",
+      "month": 7,
+      "record_id": "talk-0004",
+      "location": "Brisbane, Australia",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Keynote Talk"
+    },
+    {
+      "title": "Artificial Intellengence and Compression -- Initiatives and Beyond",
+      "year": 2023,
+      "month": 8,
+      "record_id": "talk-0003",
+      "organization": "InterNational Committee for Information Technology Standards (INCITS)",
+      "location": "San Jose, California",
+      "url": "https://www.incits.org/about/overview",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Tutorial Talk"
+    },
+    {
+      "title": "Artificial Intellengence and Compression -- Initiatives and Beyond",
+      "year": 2024,
+      "venue_or_organization": "ACCV Workshop on Rich Media with Generative AI",
+      "month": 12,
+      "record_id": "talk-0002",
+      "location": "Hanoi, Vietnam",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Invited Talk"
+    },
+    {
+      "title": "Cross-platform Reproducibility for AI-based Coding Standards",
+      "year": 2025,
+      "month": 5,
+      "record_id": "talk-0001",
+      "organization": "InterNational Committee for Information Technology Standards (INCITS)",
+      "location": "Cupertino, California",
+      "url": "https://www.incits.org/about/overview",
+      "speakers": [
+        "Tian, Dong"
+      ],
+      "talk_type": "Tutorial Talk"
+    }
+  ],
+  "patents_granted": [
+    {
+      "record_id": "US-8107744-B2",
+      "patent_number": "US-8107744-B2",
+      "title": "Picture buffering for prediction references and display",
+      "inventors": [
+        "Dong Tian",
+        "Miska Hannuksela",
+        "Ye-Kui Wang"
+      ],
+      "assignee_as_listed": "Nokia Corporation",
+      "grant_date": "2012-01-31",
+      "source_url": "https://patents.google.com/patent/US8107744B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8107744",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2012
+    },
+    {
+      "record_id": "US-8692840-B2",
+      "patent_number": "US-8692840-B2",
+      "title": "Method for modeling and estimating rendering errors in virtual images",
+      "inventors": [
+        "Ngai-Man Cheung",
+        "Dong Tian",
+        "Anthony Vetro",
+        "Huifang Sun"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2014-04-08",
+      "source_url": "https://patents.google.com/patent/US8692840B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8692840",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8760587-B2",
+      "patent_number": "US-8760587-B2",
+      "title": "Remote control device for 3D video system",
+      "inventors": [
+        "Dong Tian",
+        "Peng Yin",
+        "Wang Lin Lai",
+        "Zhenyu Wu",
+        "Chad Andrew Lefevre"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2014-06-24",
+      "source_url": "https://patents.google.com/patent/US8760587B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8760587",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8761541-B2",
+      "patent_number": "US-8761541-B2",
+      "title": "Comfort noise and film grain processing for 3 dimensional video",
+      "inventors": [
+        "Dong Tian",
+        "Dekun Zou"
+      ],
+      "assignee_as_listed": "Thomson licensing",
+      "grant_date": "2014-06-24",
+      "source_url": "https://patents.google.com/patent/US8761541B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8761541",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8780998-B2",
+      "patent_number": "US-8780998-B2",
+      "title": "Tiling in video decoding and encoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2014-07-15",
+      "source_url": "https://patents.google.com/patent/US8780998B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8780998",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8823821-B2",
+      "patent_number": "US-8823821-B2",
+      "title": "Method and system for processing multiview videos for view synthesis using motion vector predictor list",
+      "inventors": [
+        "Dong Tian",
+        "Feng Zou",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2014-09-02",
+      "source_url": "https://patents.google.com/patent/US8823821B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8823821",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8854486-B2",
+      "patent_number": "US-8854486-B2",
+      "title": "Method and system for processing multiview videos for view synthesis using skip and direct modes",
+      "inventors": [
+        "Dong Tian",
+        "Ngai-Man Cheung",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2014-10-07",
+      "source_url": "https://patents.google.com/patent/US8854486B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8854486",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8867826-B2",
+      "patent_number": "US-8867826-B2",
+      "title": "Disparity estimation for misaligned stereo image pairs",
+      "inventors": [
+        "Richard Rzeszutek",
+        "Dong Tian",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitusbishi Electric Research Laboratories, Inc.",
+      "grant_date": "2014-10-21",
+      "source_url": "https://patents.google.com/patent/US8867826B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8867826",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8913105-B2",
+      "patent_number": "US-8913105-B2",
+      "title": "Joint depth estimation",
+      "inventors": [
+        "Dong Tian",
+        "Po-Lin Lai"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2014-12-16",
+      "source_url": "https://patents.google.com/patent/US8913105B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8913105",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2014
+    },
+    {
+      "record_id": "US-8994722-B2",
+      "patent_number": "US-8994722-B2",
+      "title": "Method for enhancing depth images of scenes using trellis structures",
+      "inventors": [
+        "Dong Tian",
+        "Yongzhe WANG",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2015-03-31",
+      "source_url": "https://patents.google.com/patent/US8994722B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8994722",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9036714-B2",
+      "patent_number": "US-9036714-B2",
+      "title": "Frame packing for video coding",
+      "inventors": [
+        "Dong Tian",
+        "Polin Lai",
+        "Jiancong Luo",
+        "Peng Yin"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-05-19",
+      "source_url": "https://patents.google.com/patent/US9036714B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9036714",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9066075-B2",
+      "patent_number": "US-9066075-B2",
+      "title": "Depth map coding to reduce rendered distortion",
+      "inventors": [
+        "Woo-shik Kim",
+        "Po-Lin Lai",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-06-23",
+      "source_url": "https://patents.google.com/patent/US9066075B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9066075",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9148673-B2",
+      "patent_number": "US-9148673-B2",
+      "title": "Depth map coding",
+      "inventors": [
+        "Woo-shik Kim",
+        "Po-Lin Lai",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-09-29",
+      "source_url": "https://patents.google.com/patent/US9148673B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9148673",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9179153-B2",
+      "patent_number": "US-9179153-B2",
+      "title": "Refined depth map",
+      "inventors": [
+        "Dong Tian",
+        "Purvin Bibhas Pandit",
+        "Peng Yin"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-11-03",
+      "source_url": "https://patents.google.com/patent/US9179153B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9179153",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9185384-B2",
+      "patent_number": "US-9185384-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-11-10",
+      "source_url": "https://patents.google.com/patent/US9185384B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9185384",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9219923-B2",
+      "patent_number": "US-9219923-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2015-12-22",
+      "source_url": "https://patents.google.com/patent/US9219923B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9219923",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2015
+    },
+    {
+      "record_id": "US-9232235-B2",
+      "patent_number": "US-9232235-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2016-01-05",
+      "source_url": "https://patents.google.com/patent/US9232235B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9232235",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9253486-B2",
+      "patent_number": "US-9253486-B2",
+      "title": "Method and system for motion field backward warping using neighboring blocks in videos",
+      "inventors": [
+        "Dong Tian",
+        "Feng Zou",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2016-02-02",
+      "source_url": "https://patents.google.com/patent/US9253486B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9253486",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9264691-B2",
+      "patent_number": "US-9264691-B2",
+      "title": "Method and system for backward 3D-view synthesis prediction using neighboring blocks",
+      "inventors": [
+        "Feng Zou",
+        "Dong Tian",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2016-02-16",
+      "source_url": "https://patents.google.com/patent/US9264691B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9264691",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9338461-B2",
+      "patent_number": "US-9338461-B2",
+      "title": "Method and system for encoding collections of images and videos",
+      "inventors": [
+        "Dong Tian",
+        "Anthony Vetro",
+        "Shantanu Rane"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc",
+      "grant_date": "2016-05-10",
+      "source_url": "https://patents.google.com/patent/US9338461B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9338461",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9420310-B2",
+      "patent_number": "US-9420310-B2",
+      "title": "Frame packing for video coding",
+      "inventors": [
+        "Dong Tian",
+        "Polin Lai",
+        "Jiancong Luo",
+        "Peng Yin"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2016-08-16",
+      "source_url": "https://patents.google.com/patent/US9420310B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9420310",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9430840-B1",
+      "patent_number": "US-9430840-B1",
+      "title": "Method and system for segmenting an image based on motion vanishing points",
+      "inventors": [
+        "Dong Tian",
+        "Jiun-Yu Kao",
+        "Hassan Mansour",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2016-08-30",
+      "source_url": "https://patents.google.com/patent/US9430840B1/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9430840",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9445116-B2",
+      "patent_number": "US-9445116-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2016-09-13",
+      "source_url": "https://patents.google.com/patent/US9445116B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9445116",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9485492-B2",
+      "patent_number": "US-9485492-B2",
+      "title": "Compression methods and apparatus for occlusion data",
+      "inventors": [
+        "Dong Tian",
+        "Wang Lin Lai"
+      ],
+      "assignee_as_listed": "Thomson Licensing Llc",
+      "grant_date": "2016-11-01",
+      "source_url": "https://patents.google.com/patent/US9485492B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9485492",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9510787-B2",
+      "patent_number": "US-9510787-B2",
+      "title": "Method and system for reconstructing sampled signals",
+      "inventors": [
+        "Andrei Kniazev",
+        "Akshay Gadde",
+        "Dong Tian",
+        "Hassan Mansour",
+        "Richard C Waters"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2016-12-06",
+      "source_url": "https://patents.google.com/patent/US9510787B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9510787",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2016
+    },
+    {
+      "record_id": "US-9569819-B2",
+      "patent_number": "US-9569819-B2",
+      "title": "Coding of depth maps",
+      "inventors": [
+        "Po-Lin Lai",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2017-02-14",
+      "source_url": "https://patents.google.com/patent/US9569819B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9569819",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9600865-B2",
+      "patent_number": "US-9600865-B2",
+      "title": "Method for graph based processing of signals",
+      "inventors": [
+        "Dong Tian",
+        "Hassan Mansour",
+        "Andrei Kniazev",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2017-03-21",
+      "source_url": "https://patents.google.com/patent/US9600865B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9600865",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9600896-B1",
+      "patent_number": "US-9600896-B1",
+      "title": "Method and system for segmenting pedestrian flows in videos",
+      "inventors": [
+        "Hassan Mansour",
+        "Caglayan Dicle",
+        "Dong Tian",
+        "Mouhacine Benosman",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2017-03-21",
+      "source_url": "https://patents.google.com/patent/US9600896B1/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9600896",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9619755-B2",
+      "patent_number": "US-9619755-B2",
+      "title": "Method for estimating parameters of a graph spectral filter using training data",
+      "inventors": [
+        "Yongzhe WANG",
+        "Dong Tian",
+        "Hassan Mansour",
+        "Anthony Vetro",
+        "Antonio Ortega"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2017-04-11",
+      "source_url": "https://patents.google.com/patent/US9619755B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9619755",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9679365-B2",
+      "patent_number": "US-9679365-B2",
+      "title": "Processing high dynamic range images",
+      "inventors": [
+        "Jiefu Zhai",
+        "Zhe Wang",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2017-06-13",
+      "source_url": "https://patents.google.com/patent/US9679365B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9679365",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9679387-B2",
+      "patent_number": "US-9679387-B2",
+      "title": "Depth-weighted group-wise principal component analysis for video foreground/background separation",
+      "inventors": [
+        "Dong Tian",
+        "Hassan Mansour",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2017-06-13",
+      "source_url": "https://patents.google.com/patent/US9679387B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9679387",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9706217-B2",
+      "patent_number": "US-9706217-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2017-07-11",
+      "source_url": "https://patents.google.com/patent/US9706217B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9706217",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9838705-B2",
+      "patent_number": "US-9838705-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2017-12-05",
+      "source_url": "https://patents.google.com/patent/US9838705B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9838705",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2017
+    },
+    {
+      "record_id": "US-9883161-B2",
+      "patent_number": "US-9883161-B2",
+      "title": "Compression methods and apparatus for occlusion data",
+      "inventors": [
+        "Dong Tian",
+        "Wang Lin Lai"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2018-01-30",
+      "source_url": "https://patents.google.com/patent/US9883161B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9883161",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-9892520-B2",
+      "patent_number": "US-9892520-B2",
+      "title": "Method and system for segmenting pedestrian flows in videos",
+      "inventors": [
+        "Hassan Mansour",
+        "Caglayan Dicle",
+        "Dong Tian",
+        "Mouhacine Benosman",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2018-02-13",
+      "source_url": "https://patents.google.com/patent/US9892520B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9892520",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-9942558-B2",
+      "patent_number": "US-9942558-B2",
+      "title": "Inter-layer dependency information for 3DV",
+      "inventors": [
+        "Dong Tian",
+        "Wang Lin Lai"
+      ],
+      "assignee_as_listed": "Thomson Licensing",
+      "grant_date": "2018-04-10",
+      "source_url": "https://patents.google.com/patent/US9942558B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9942558",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-9973771-B2",
+      "patent_number": "US-9973771-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2018-05-15",
+      "source_url": "https://patents.google.com/patent/US9973771B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9973771",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-9986254-B1",
+      "patent_number": "US-9986254-B1",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2018-05-29",
+      "source_url": "https://patents.google.com/patent/US9986254B1/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9986254",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-10129557-B2",
+      "patent_number": "US-10129557-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2018-11-13",
+      "source_url": "https://patents.google.com/patent/US10129557B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10129557",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-10154281-B2",
+      "patent_number": "US-10154281-B2",
+      "title": "Method and apparatus for keypoint trajectory coding on compact descriptor for video analysis",
+      "inventors": [
+        "Dong Tian",
+        "Huifang Sun",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2018-12-11",
+      "source_url": "https://patents.google.com/patent/US10154281B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10154281",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2018
+    },
+    {
+      "record_id": "US-10198792-B2",
+      "patent_number": "US-10198792-B2",
+      "title": "Method and devices for depth map processing",
+      "inventors": [
+        "Wang Lin Lai",
+        "Shujie Liu",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2019-02-05",
+      "source_url": "https://patents.google.com/patent/US10198792B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10198792",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10229533-B2",
+      "patent_number": "US-10229533-B2",
+      "title": "Methods and systems for fast resampling method and apparatus for point cloud data",
+      "inventors": [
+        "Dong Tian",
+        "Siheng Chen",
+        "Chen Feng",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2019-03-12",
+      "source_url": "https://patents.google.com/patent/US10229533B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10229533",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10298948-B2",
+      "patent_number": "US-10298948-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2019-05-21",
+      "source_url": "https://patents.google.com/patent/US10298948B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10298948",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10298952-B2",
+      "patent_number": "US-10298952-B2",
+      "title": "Methods and apparatus for motion skip move with multiple inter-view reference pictures",
+      "inventors": [
+        "Dong Tian",
+        "Purvin Bibhas Pandit",
+        "Peng Yin"
+      ],
+      "assignee_as_listed": "Interdigital Madison Patent Holdings",
+      "grant_date": "2019-05-21",
+      "source_url": "https://patents.google.com/patent/US10298952B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10298952",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10417748-B2",
+      "patent_number": "US-10417748-B2",
+      "title": "Filtering and edge encoding and decoding for depth maps",
+      "inventors": [
+        "Wang Lin Lai",
+        "Shujie Liu",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2019-09-17",
+      "source_url": "https://patents.google.com/patent/US10417748B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10417748",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10432958-B2",
+      "patent_number": "US-10432958-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2019-10-01",
+      "source_url": "https://patents.google.com/patent/US10432958B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10432958",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10499054-B2",
+      "patent_number": "US-10499054-B2",
+      "title": "System and method for inter-frame predictive compression for point clouds",
+      "inventors": [
+        "Dong Tian",
+        "Eduardo Pavez",
+        "Robert Cohen",
+        "Anthony Vetro"
+      ],
+      "assignee_as_listed": "Mitsubishi Electric Research Laboratories, Inc.",
+      "grant_date": "2019-12-03",
+      "source_url": "https://patents.google.com/patent/US10499054B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10499054",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2019
+    },
+    {
+      "record_id": "US-10764596-B2",
+      "patent_number": "US-10764596-B2",
+      "title": "Tiling in video encoding and decoding",
+      "inventors": [
+        "Purvin Bibhas Pandit",
+        "Peng Yin",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Dolby Laboratories Licensing Corporation",
+      "grant_date": "2020-09-01",
+      "source_url": "https://patents.google.com/patent/US10764596B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10764596",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2020
+    },
+    {
+      "record_id": "US-12120326-B2",
+      "patent_number": "US-12120326-B2",
+      "title": "Method and apparatus for encoding and decoding 3D video content",
+      "inventors": [
+        "Dong Tian",
+        "Po-Lin Lai",
+        "Jiancong Luo"
+      ],
+      "assignee_as_listed": "Interdigital Madison Patent Holdings",
+      "grant_date": "2024-10-15",
+      "source_url": "https://patents.google.com/patent/US12120326B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12120326",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2024
+    },
+    {
+      "record_id": "US-12316844-B2",
+      "patent_number": "US-12316844-B2",
+      "title": "3D point cloud enhancement with multiple measurements",
+      "inventors": [
+        "Jiahao PANG",
+        "Xue Zhang",
+        "Gene Cheung",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Interdigital Vc Holdings, Inc.",
+      "grant_date": "2025-05-27",
+      "source_url": "https://patents.google.com/patent/US12316844B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12316844",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2025
+    },
+    {
+      "record_id": "US-12488511-B2",
+      "patent_number": "US-12488511-B2",
+      "title": "Apparatus and method for point cloud processing",
+      "inventors": [
+        "Muhammad Asad Lodhi",
+        "Jiahao PANG",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "Interdigital Patent Holdings, Inc.",
+      "grant_date": "2025-12-02",
+      "source_url": "https://patents.google.com/patent/US12488511B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12488511",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2025
+    },
+    {
+      "record_id": "US-12518433-B2",
+      "patent_number": "US-12518433-B2",
+      "title": "Learning-based point cloud compression via tearing transform",
+      "inventors": [
+        "Dong Tian",
+        "Jiahao PANG",
+        "Maurice Quach",
+        "Giuseppe VALENZISE",
+        "Frederic Dufaux"
+      ],
+      "assignee_as_listed": "Interdigital Patent Holdings, Inc.",
+      "grant_date": "2026-01-06",
+      "source_url": "https://patents.google.com/patent/US12518433B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12518433",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12537949-B2",
+      "patent_number": "US-12537949-B2",
+      "title": "Methods and apparatus for kernel tensor and tree partition based neural network compression framework",
+      "inventors": [
+        "Hua Yang",
+        "Duanshun Li",
+        "Dong Tian",
+        "Yuwen He"
+      ],
+      "assignee_as_listed": "Interdigital Vc Holdings, Inc.",
+      "grant_date": "2026-01-27",
+      "source_url": "https://patents.google.com/patent/US12537949B2/en",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12537949",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12646222-B2",
+      "patent_number": "US-12646222-B2",
+      "title": "State summarization for binary voxel grid coding",
+      "inventors": [
+        "Maurice Quach",
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Dong Tian",
+        "Giuseppe Valenzise",
+        "Frederic Dufaux"
+      ],
+      "assignee_as_listed": "InterDigital Patent Holdings, Inc.",
+      "grant_date": "2026-06-02",
+      "source_url": "https://patents.justia.com/patent/12646222",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12646222",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12688585-B2",
+      "patent_number": "US-12688585-B2",
+      "title": "Concavity-based grouping for unorganized 3D point cloud segmentation and abstraction",
+      "inventors": [
+        "Ruoyu Wang",
+        "Chen Feng",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.; New York University",
+      "grant_date": "2026-07-21",
+      "source_url": "https://patents.justia.com/patent/12688585",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12688585",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12694575-B2",
+      "patent_number": "US-12694575-B2",
+      "title": "Progressive lossless point cloud attribute coding",
+      "inventors": [
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-07-28",
+      "source_url": "https://patents.justia.com/patent/12694575",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12694575",
+      "review_status": "source_listed_official_grant_link_attached",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12739433-B2",
+      "patent_number": "US-12739433-B2",
+      "title": "Point cloud attribute compression with point cloud geometry decoupling",
+      "inventors": [
+        "Yuning Huang",
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Junghyun Ahn",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-09-15",
+      "source_url": "https://patentsgazette.uspto.gov/week37/OG/html/1550-3/US12739433-20260915.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12739433",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12764331-B2",
+      "patent_number": "US-12764331-B2",
+      "title": "Dynamic PCC with multiple reference frames",
+      "inventors": [
+        "Junghyun Ahn",
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-10-13",
+      "source_url": "https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12764331-20261013.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12764331",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12786419-B2",
+      "patent_number": "US-12786419-B2",
+      "title": "Outlier grouping based point cloud compression",
+      "inventors": [
+        "Jiahao Pang",
+        "Dong Tian",
+        "Maurice Quach",
+        "Giuseppe Valenzise",
+        "Frederic Dufaux"
+      ],
+      "assignee_as_listed": "InterDigital Patent Holdings, Inc.",
+      "grant_date": "2026-11-03",
+      "source_url": "https://patentsgazette.uspto.gov/week44/OG/html/1552-1/US12786419-20261103.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12786419",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12793282-B2",
+      "patent_number": "US-12793282-B2",
+      "title": "Learning-based point cloud geometry compression framework",
+      "inventors": [
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Junghyun Ahn",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-11-10",
+      "source_url": "https://patentsgazette.uspto.gov/week45/OG/html/1552-2/US12793282-20261110.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12793282",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12795111-B2",
+      "patent_number": "US-12795111-B2",
+      "title": "Rate control for point cloud coding with a hyperprior model",
+      "inventors": [
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Junghyun Ahn",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-11-10",
+      "source_url": "https://patentsgazette.uspto.gov/week45/OG/html/1552-2/US12795111-20261110.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12795111",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12804206-B2",
+      "patent_number": "US-12804206-B2",
+      "title": "End-to-end learning-based point cloud coding framework",
+      "inventors": [
+        "Jiahao Pang",
+        "Muhammad Asad Lodhi",
+        "Junghyun Ahn",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-11-17",
+      "source_url": "https://patentsgazette.uspto.gov/week46/OG/html/1552-3/US12804206-20261117.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12804206",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    },
+    {
+      "record_id": "US-12826319-B2",
+      "patent_number": "US-12826319-B2",
+      "title": "Learning-based predictive coding for dynamic point clouds",
+      "inventors": [
+        "Junghyun Ahn",
+        "Jiahao Pang",
+        "Dong Tian"
+      ],
+      "assignee_as_listed": "InterDigital VC Holdings, Inc.",
+      "grant_date": "2026-12-08",
+      "source_url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12826319-20261208.html",
+      "official_uspto_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12826319",
+      "review_status": "verified_against_USPTO_Official_Gazette",
+      "year": 2026
+    }
+  ],
+  "patent_inventory_note": {
+    "count": 63,
+    "unit": "unique U.S. grant numbers",
+    "as_of": "2026-12-18",
+    "qualification": "minimum identified, not certified exhaustive; continuations count separately; applications and foreign counterparts excluded"
+  }
+}

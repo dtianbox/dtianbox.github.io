@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "contributions_and_descriptions": [
+    {
+      "id": "contribution.pcc_codec",
+      "topic": "AI-based point-cloud compression",
+      "description": "Developed a unified point-cloud geometry codec spanning dense and sparse domains, intra-frame and inter-frame coding, lossy and lossless modes, and local training strategies.",
+      "editorial_status": "Source description; claims about breadth and performance should be reviewed before reuse."
+    },
+    {
+      "id": "contribution.reproducibility",
+      "topic": "Cross-device reproducibility",
+      "description": "Worked on deterministic, reproducible neural coding across heterogeneous GPU and NPU architectures.",
+      "editorial_status": "Source description; review before reuse."
+    },
+    {
+      "id": "contribution.entropygs_uhpcc",
+      "topic": "3D Gaussian Splatting and point-cloud feature coding",
+      "description": "CV attributes efficient entropy coding for 3D Gaussian Splatting (EntropyGS) and unified octree-feature propagation models (UH-PCC).",
+      "editorial_status": "Check publication status and individual contribution details against the cited works."
+    },
+    {
+      "id": "contribution.motion_estimation",
+      "topic": "Dynamic point-cloud coding",
+      "description": "Formulated hierarchical learned motion-estimation and compensation algorithms for dynamic 3D sequences.",
+      "editorial_status": "Source description; review before reuse."
+    },
+    {
+      "id": "contribution.pc_error",
+      "topic": "Point-cloud quality evaluation",
+      "description": "Formulated the pc_error objective quality metric and reference software; the CV states MPEG adopted it for point-cloud standard development.",
+      "editorial_status": "Adoption claim should be independently checked before reuse."
+    },
+    {
+      "id": "contribution.pointcloud_learning",
+      "topic": "Unsupervised 3D point-cloud learning",
+      "description": "Co-authored FoldingNet, KCNet, TearingNet, and FESTA.",
+      "editorial_status": "Verify specific role and preferred description for each work."
+    },
+    {
+      "id": "contribution.mvc_standardization",
+      "topic": "Multi-view video coding",
+      "description": "CV describes contributions to MVC and MV-HEVC extensions and reference software coordination.",
+      "editorial_status": "Source description; verify deployment and coordinator claims before reuse."
+    },
+    {
+      "id": "description.position.interdigital",
+      "topic": "Role description: Senior Director and Senior Principal Engineer at InterDigital, Inc.",
+      "description": "Leads a team focused on AI-based point-cloud compression and neural video coding; defines technical strategy, roadmaps, model architectures, and research infrastructure; leads university collaborations.",
+      "review_status": "Source description includes evaluative language; review before reuse."
+    },
+    {
+      "id": "description.position.merl_sprs",
+      "topic": "Role description: Senior Principal Member Research Staff at Mitsubishi Electric Research Laboratories (MERL)",
+      "description": "Research in 3D video coding, point-cloud processing, graph signal processing, unsupervised learning, and objective point-cloud quality evaluation.",
+      "review_status": "Source description; review before reuse."
+    },
+    {
+      "id": "description.position.merl_pmrs",
+      "topic": "Role description: Principal Member Research Staff at Mitsubishi Electric Research Laboratories (MERL)",
+      "description": "Research in multi-view video coding, 3D video signal processing, and graph-based image filtering.",
+      "review_status": "Source description; review before reuse."
+    },
+    {
+      "id": "description.position.thomson",
+      "topic": "Role description: Senior Research Scientist at Thomson Corporate Research",
+      "description": "Research in multi-view video coding and MV-HEVC; reference software coordination for 3D-AVC and MV-HEVC.",
+      "review_status": "Source description; review before reuse."
+    },
+    {
+      "id": "description.position.tampere",
+      "topic": "Role description: Visiting Researcher at Tampere University of Technology",
+      "description": "Contributed algorithms for mobile video transmission and error resilience to H.264/AVC.",
+      "review_status": "Source description; review before reuse."
+    }
+  ],
+  "profile_statements_for_editorial_review": [
+    {
+      "id": "profile.ai_compression_promoter",
+      "statement": "Promoter of AI technologies for compression"
+    }
+  ]
+}
