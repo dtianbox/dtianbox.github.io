@@ -50,7 +50,7 @@
     .section h2 { margin:0; font-family:Georgia,serif; font-size:clamp(30px,3.5vw,42px); font-weight:500; letter-spacing:-.045em; line-height:1.1; }
     .section-copy { max-width:650px; color:var(--muted); font-size:16px; line-height:1.75; }
     .section-copy p { margin:0 0 16px; }
-    .ideas { margin-top:42px; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .ideas { margin-top:42px; display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
     .idea { padding:19px 18px 21px 0; min-height:150px; }
     .idea + .idea { border-left:1px solid var(--line); padding-left:22px; }
     .idea b { display:block; margin-bottom:25px; color:#47808a; font-size:11px; letter-spacing:.12em; }
@@ -77,20 +77,17 @@
       .snow { top:60px; } .section { padding:46px 0; }
       .section-head { grid-template-columns:1fr; gap:16px; }
       .section-copy { font-size:15px; }
-      .ideas { grid-template-columns:1fr 1fr; margin-top:38px; }
-      .idea { min-height:165px; padding-top:20px; } .idea h3 { font-size:18px; }
-      .idea:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid var(--line); }
-      .idea:nth-child(4) { border-top:1px solid var(--line); }
+      .ideas { grid-template-columns:1fr; margin-top:38px; }
+      .idea, .idea + .idea { min-height:0; padding:18px 0 21px; border-left:0; }
+      .idea + .idea { border-top:1px solid var(--line); }
+      .idea b { margin-bottom:15px; }
+      .idea h3 { font-size:18px; }
       .invite-inner { align-items:flex-start; flex-direction:column; gap:25px; }
       .invite h2 { font-size:clamp(34px,9vw,48px); }
       footer { gap:15px; align-items:flex-start; flex-direction:column; }
     }
     @media(max-width:480px) {
       .wrap { width:calc(100% - 32px); }
-      .ideas { grid-template-columns:1fr; }
-      .idea, .idea + .idea { min-height:0; padding:18px 0 21px; border-left:0; }
-      .idea + .idea { border-top:1px solid var(--line); }
-      .idea b { margin-bottom:15px; }
       .speaker { grid-template-columns:62px 1fr; gap:14px; }
       .speaker img { width:62px; height:62px; }
       .speaker strong { font-size:19px; }
@@ -124,10 +121,9 @@
       <section class="section" id="themes">
         <div class="section-head"><div><p class="eyebrow">Across images, video &amp; 3D</p><h2>From better bits to richer worlds.</h2></div><div class="section-copy"><p>The talk explores how learning can improve video coding and how MPEG AI-PCC applies learned compression to point clouds. It then turns to emerging directions, including generative decoding and world models, before closing with challenges in coding performance, reproducibility, complexity, and conformance.</p></div></div>
         <div class="ideas">
-          <article class="idea"><b>PART 1</b><h3>Video coding</h3><p>Where learning can improve motion prediction, filtering, and end to end codec design.</p></article>
-          <article class="idea"><b>PART 2</b><h3>Point cloud coding</h3><p>How MPEG AI PCC brings learned compression to 3D graphics.</p></article>
-          <article class="idea"><b>PART 3</b><h3>Emerging directions</h3><p>Generative decoding and world models for low bitrate, interactive media.</p></article>
-          <article class="idea"><b>PART 4</b><h3>Challenges</h3><p>Performance, reproducibility, complexity, and conformance in real systems.</p></article>
+          <article class="idea"><b>PART 1</b><h3>AI for compression</h3><p>Algorithm design and standardization in learned video coding and MPEG AI-PCC for 3D point clouds.</p></article>
+          <article class="idea"><b>PART 2</b><h3>Emerging directions</h3><p>Generative decoding and world models for low-bitrate, interactive media.</p></article>
+          <article class="idea"><b>PART 3</b><h3>Challenges</h3><p>Performance, reproducibility, complexity, and conformance in real systems.</p></article>
         </div>
       </section>
       <section class="section" id="development">
